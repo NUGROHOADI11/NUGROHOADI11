@@ -3,7 +3,7 @@
 **Backend & Cloud Software Engineer** | Informatics Graduate (GPA 3.83/4.00)  
 Focused on building scalable microservices, API gateways, and cloud-native systems with clean architecture, automated testing, and reliable CI/CD pipelines.
 
-- 🔭 Currently **Backend & Cloud Engineer Intern** at **PT Kimia Farma Tbk** (API Gateway with Apache APISIX, Authentik, AWS EKS, Go, Laravel, Redis, k6)
+- 🔭 Currently **Fullstack Intern** at **PT Kimia Farma Tbk** (API Gateway with Apache APISIX, Authentik, AWS EKS, Go, Laravel, Redis, k6)
 - 🚀 **Internal Vice Lead** & Front-End Developer at **@digistarclub** (Telkom Indonesia)
 - ☁️ **Bangkit Academy Cloud Computing (Distinction)** | **AWS Certified Cloud Practitioner** | **Alibaba Cloud Certified Developer**
 - 🏆 **Google Skills Arcade 2026 Facilitator** | **DigiHack 2025 Semi-Finalist** | **MagangHub Kemnaker, Magenta BUMN & MSIB Batch 5 & 7 Awardee**
